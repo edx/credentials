@@ -98,7 +98,6 @@ class UpdateIsActiveTests(TestCase):
         update_is_active(self.strategy, user=None, response={})
 
 
-@ddt.ddt
 class LoginPipelineTests(SiteMixin, TestCase):
     """
     Run the real SSO login flow for a user that is inactive in Credentials.
