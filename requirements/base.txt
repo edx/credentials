@@ -311,6 +311,7 @@ pygments==2.19.2
     # via -r requirements/base.in
 pyjwt[crypto]==2.10.1
     # via
+    #   -r requirements/base.in
     #   drf-jwt
     #   edx-auth-backends
     #   edx-drf-extensions
